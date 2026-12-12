@@ -1,5 +1,3 @@
-# Sudhanshu Kumar Singh
-
 ### Full Stack Developer | React.js | Next.js | Java | Spring Boot
 
 Welcome to my portfolio repository! I'm a Full Stack Developer passionate about building modern, scalable, responsive, and user-friendly web applications.
